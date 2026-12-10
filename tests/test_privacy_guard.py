@@ -33,6 +33,16 @@ class PublicationGuardTests(unittest.TestCase):
         text = '# ADAPT\n## 1. 수행 내용\n# 02 · 화면\n2026.08.25 ~ 현재\n2026-10-14 기준\nS3 · B2B · Cafe24 · Qoo10\nS3에 저장\n매출 [마스킹], 처리량 [마스킹]\n'
         self.assertEqual([], self.guard.check_blob('docs/story.md', text.encode()))
 
+    def test_reviewed_example_line_is_allowed_only_as_reviewed(self):
+        import hashlib
+        line = '- 예시 회원 약 98만 명'
+        self.guard.POLICY = dict(self.guard.POLICY, reviewed_example_lines={
+            'docs/story.md': [hashlib.sha256(line.encode()).hexdigest()]})
+        self.assertEqual([], self.guard.check_blob('docs/story.md', ('  ' + line + '\n').encode()))
+        self.assertTrue(self.guard.check_blob('docs/other.md', line.encode()))
+        self.assertTrue(self.guard.check_blob('docs/story.md', line.replace('98', '97').encode()))
+        self.assertTrue(self.guard.check_blob('docs/story.md', (line + ' person@example.com').encode()))
+
     def test_credentials_contacts_and_internal_links_are_blocked(self):
         for s in ['person@example.com', '010-1234-5678', 's3://private-bucket/path',
                   'https://tenant.my.salesforce.com/path', 'C:\\Users\\person\\data',

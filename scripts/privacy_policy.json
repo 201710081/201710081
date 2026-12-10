@@ -27,5 +27,17 @@
     "docs/library/assets/mz.png": "a64eeee911ace10a89a7dfa3cc3f82ae4e7c6694201a3e7028211e9b347251c0",
     "docs/library/assets/opex.png": "eb452586c603db865bfef146a8968c88345984106fae280ffc316542671bcbe3",
     "docs/library/assets/webref.png": "e5f366414dbe56ba78192662062cf6bc778c8414174300465a0ef5572fa3f1b7"
+  },
+  "reviewed_example_lines": {
+    "README.md": [
+      "e80c5c13b5dfa20296aa0239c852f8a3a2931b794c18f97bf2ea5fffc51e6e3b",
+      "bd9fb78d5ad81b9e998459109ce692c929468eff47cb471d5dda0ac7214b830e",
+      "7b6c200cf04b76693814b169b2f5e23e0f0c8340e84451874d13f370d600f112"
+    ],
+    "docs/project-experience.md": [
+      "e80c5c13b5dfa20296aa0239c852f8a3a2931b794c18f97bf2ea5fffc51e6e3b",
+      "bd9fb78d5ad81b9e998459109ce692c929468eff47cb471d5dda0ac7214b830e",
+      "7b6c200cf04b76693814b169b2f5e23e0f0c8340e84451874d13f370d600f112"
+    ]
   }
 }

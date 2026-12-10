@@ -45,6 +45,9 @@ def check_blob(name, data, mode='100644'):
         for label, pattern in SENSITIVE:
             if re.search(pattern, line):
                 errors.append(f'line {line_no}: {label}')
+        # Lines whose numbers were replaced with example values, reviewed per file and exact text.
+        if hashlib.sha256(line.strip().encode('utf-8')).hexdigest() in POLICY.get('reviewed_example_lines', {}).get(name, []):
+            continue
         probe = line
         for url in sorted(POLICY['existing_public_urls'], key=len, reverse=True):
             probe = probe.replace(url, '')
