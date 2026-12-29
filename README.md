@@ -4,7 +4,7 @@
 
 <p align="center"><a href="https://github.com/201710081/201710081/blob/main/docs/project-experience.md"><b>📖 상세 경력기술서 보기</b></a></p>
 
-<p align="center"><a href="docs/library/README.md"><b>📊 대시보드 자료실 보기</b></a><br><sub>운영비용 · 영업 파이프라인 · 매출 · 현금흐름 · 웹 행동 분석 | 이미지와 설명</sub></p>
+<p align="center"><a href="docs/library/README.md"><b>📊 대시보드 자료실 보기</b></a><br><sub>멤버십 · 운영비용 · 영업 파이프라인 · 매출 · 현금흐름 · 웹 행동 분석 | 이미지와 설명</sub></p>
 
 <p align="center">
   비즈니스 질문을 <b>지표</b>로 정의하고,<br>
@@ -195,6 +195,8 @@
 **진행상황 기준: 2026-12-28.** 화면 개발과 산출물 전달을 마치고 정식 오픈 전 최종 반영 단계입니다. 운영 활용 성과는 확인 전이라 기재하지 않습니다.
 
 **공개 범위:** 본문의 회원 수·행 수·소요 시간은 실제 값이 아닌 **예시 값으로 바꿔** 적었습니다. 회원·매출·쿠폰 원본, 테이블 정의, 서버 주소와 워크북은 공개하지 않습니다.
+
+[예시 값으로 바꾼 화면과 설명](docs/library/membership.md)
 
 </details>
 

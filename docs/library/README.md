@@ -2,7 +2,7 @@
 
 # 대시보드 자료실
 
-> 회사명·로고·실제 수치·상품 및 업체 상세정보를 마스킹했습니다. 차트 형태와 배치는 화면 설명을 위해 유지했습니다.
+> 회사명·로고·실제 수치·상품 및 업체 상세정보를 마스킹했습니다. 차트 형태와 배치는 화면 설명을 위해 유지했습니다. 멤버십 분석 화면은 숫자를 가리는 대신 실제와 다른 예시 값으로 바꿨습니다.
 
 <table>
 <tr>
@@ -31,6 +31,18 @@
 <h3><a href="cashflow.md">04 · 펀드·ETF 현금흐름 모니터링</a></h3>
 <p>운용자산의 변화는 어느 상품군에서 발생했는가?</p>
 <p><sub>기간 비교 / 분류별 탐색 / 상세 표</sub></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="membership.md"><img src="assets/membership-journey.png" alt="멤버십 이벤트 여정 분석 — 예시 값으로 바꾼 화면" width="100%"></a>
+<h3><a href="membership.md">06 · 멤버십 등급·혜택·이벤트 여정 분석</a></h3>
+<p>회원 등급은 어떻게 움직이고, 혜택과 이벤트는 구매로 이어지는가?</p>
+<p><sub>기획·개발 / 혜택 ROI 비교 / 생키 여정</sub></p>
+</td>
+<td width="50%" valign="top">
+<a href="membership.md"><img src="assets/membership-grade.png" alt="멤버십 등급 현황 — 예시 값으로 바꾼 화면" width="100%"></a>
+<p><sub>같은 프로젝트의 등급 현황 화면</sub></p>
 </td>
 </tr>
 </table>
